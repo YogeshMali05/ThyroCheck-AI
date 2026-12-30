@@ -25,8 +25,6 @@ pip install -r requirements.txt
 pytest
 ```
 
-## Data
-Download a thyroid ultrasound dataset (e.g. from Kaggle) and arrange it as one folder per class:
 ```
 data/thyroid/benign/*.png
 data/thyroid/malignant/*.png
@@ -45,8 +43,4 @@ streamlit run app_streamlit.py
 uvicorn api:app --reload      # POST /predict, POST /report
 ```
 
-## Results
-_Add your own validation accuracy, recall and ROC-AUC here after training._
 
-## Notes
-Model layout follows the Fibonacci-width idea; compare with the source paper's exact specification before citing it as a reproduction.
